@@ -1,5 +1,6 @@
 # Welcome to the ft_transcendence wiki!
 
+MANDATORY # 
 
 The mandatory parts and what is left to do.
 
@@ -52,6 +53,8 @@ HTTPS for all aspects of connexion : OK
 Validation mechanisms : KO
 
 Secure Website and API: KO
+
+MODULE# 
 
 
 The modules that should be done or are a goal to pursue.
