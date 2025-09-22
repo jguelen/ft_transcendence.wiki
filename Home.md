@@ -44,9 +44,9 @@ Visual have to capture the essence of pong : OK
 
 ## //Security
 
-Password hashed : KO
+Password hashed : OK
 
-SQL injections/XSS attacks protections : KO
+SQL injections/XSS attacks protections : OK et KO
 
 HTTPS for all aspects of connexion : OK
 
