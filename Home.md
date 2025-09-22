@@ -87,6 +87,7 @@ User profiles display their stats : KO
 
 Users have Match History : KO
 
+Oauth : OK (10)
 
 ## //Gameplay
 
