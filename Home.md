@@ -122,6 +122,8 @@ Server-Sider Rendering (SSR) : KO (5)
 Server-Side Pong and API : KO (10) Can pass
 
 
+## TOTAL
+
 MANDATORY : KO (+25)
 
 TOTAL OK : 60 (5 Major Module and 2 Minor Module)
