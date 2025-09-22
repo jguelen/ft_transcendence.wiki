@@ -130,7 +130,7 @@ Server-Side Pong and API : KO (10) Can pass
 
 MANDATORY : KO (+25)
 
-TOTAL OK : 60 (5 Major Module and 2 Minor Module)
+TOTAL OK : 70 (6 Major Module and 2 Minor Module)
 
 TOTAL POTENTIAL : 25 (1 Major Module and 3 Minor Module)
 
