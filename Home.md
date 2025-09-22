@@ -1,6 +1,6 @@
 # Welcome to the ft_transcendence wiki!
 
-MANDATORY # 
+# //MANDATORY
 
 The mandatory parts and what is left to do.
 
@@ -54,8 +54,8 @@ Validation mechanisms : KO
 
 Secure Website and API: KO
 
-MODULE# 
 
+# //MODULE
 
 The modules that should be done or are a goal to pursue.
 
