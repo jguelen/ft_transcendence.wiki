@@ -1,11 +1,11 @@
-Welcome to the ft_transcendence wiki!
+# Welcome to the ft_transcendence wiki!
 
 
 The mandatory parts and what is left to do.
 
 Here is the list of mandatory parts left :
 
-//Minimal technical requirement
+## //Minimal technical requirement
 
 
 Backend PHP or Module : Module
@@ -24,7 +24,7 @@ Docker to run Website : OK
 
 
 
-//Game
+## //Game
 
 Live Pong Game 1v1 local : OK (see Modules for Remote)
 
@@ -41,7 +41,7 @@ All player ave the same rule and speed : OK
 Visual have to capture the essence of pong : OK
 
 
-//Security
+## //Security
 
 Password hashed : KO
 
@@ -57,7 +57,7 @@ Secure Website and API: KO
 The modules that should be done or are a goal to pursue.
 
 Here is the list of those module and what is left to do to achieve them :
-//Web
+## //Web
 
 FrameWork for backend : OK (10)
 
@@ -66,7 +66,7 @@ FrameWork for frontend : KO (5)
 Databse for backend : OK (5)
 
 
-//User Management or Standard user management (10)
+## //User Management or Standard user management (10)
 
 Users can subscribe securely : KO 
 
@@ -85,7 +85,7 @@ User profiles display their stats : KO
 Users have Match History : KO
 
 
-//Gameplay
+## //Gameplay
 
 Remote players : OK (10)
 
@@ -96,17 +96,17 @@ Game customization : OK (5)
 Live Chat : KO (10)
 
 
-//AI-Algo
+## //AI-Algo
 
 AI opponent : OK (10)
 
 
-//Devops
+## //Devops
 
 Backend as Microservices : OK (10)
 
 
-//Accessibility
+## //Accessibility
 
 Suport on all device : KO (5) Can pass
 
@@ -117,7 +117,7 @@ Multiple language support : KO (5) Can pass
 Server-Sider Rendering (SSR) : KO (5)
 
 
-//Server-Side Pong
+## //Server-Side Pong
 
 Server-Side Pong and API : KO (10) Can pass
 
