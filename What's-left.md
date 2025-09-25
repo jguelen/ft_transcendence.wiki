@@ -2,6 +2,7 @@ Important
 - Friends
 - Server connection OK
 - Test Remote
+- Don't get all user in PongGame
 
 Less Important
 -3d graphics
