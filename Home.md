@@ -31,9 +31,9 @@ Live Pong Game 1v1 local : OK (see Modules for Remote)
 
 Pong Tournament local : OK
 
-Player must be able to input there alias for the tournament : KO
+Player must be able to input there alias for the tournament : OK
 
-Tournament with Standart User Management : KO
+Tournament with Standart User Management : OK
 
 Announce next Match : KO
 
@@ -71,9 +71,9 @@ Databse for backend : OK (5)
 
 ## //User Management or Standard user management (10)
 
-Users can subscribe securely : KO 
+Users can subscribe securely : OK
 
-Registerd users can securely login : KO
+Registerd users can securely login : OK
 
 Users can select a unique display name for tournaments : KO
 
@@ -83,9 +83,9 @@ Users can upload avatar with default option : Done put not totaly implemented
 
 Users can add friend and view their status : KO
 
-User profiles display their stats : KO
+User profiles display their stats : OK
 
-Users have Match History : KO
+Users have Match History : OK
 
 Oauth : OK (10)
 
