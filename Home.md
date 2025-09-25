@@ -35,7 +35,7 @@ Player must be able to input there alias for the tournament : OK
 
 Tournament with Standart User Management : OK
 
-Announce next Match : KO
+Announce next Match : OK
 
 All player ave the same rule and speed : OK
 
@@ -50,9 +50,9 @@ SQL injections/XSS attacks protections : OK et KO
 
 HTTPS for all aspects of connexion : OK
 
-Validation mechanisms : KO
+Validation mechanisms : OK
 
-Secure Website and API: KO
+Secure Website and API: OK
 
 
 # //MODULE
@@ -79,7 +79,7 @@ Users can select a unique display name for tournaments : KO
 
 Users can update their info : KO
 
-Users can upload avatar with default option : Done put not totaly implemented
+Users can upload avatar with default option : OK
 
 Users can add friend and view their status : KO
 
@@ -87,7 +87,7 @@ User profiles display their stats : OK
 
 Users have Match History : OK
 
-Oauth : OK (10)
+Oauth : KO (10)
 
 ## //Gameplay
 
@@ -114,7 +114,7 @@ Backend as Microservices : OK (10)
 
 Suport on all device : KO (5) Can pass
 
-Multiple browser : KO (5) Can pass
+Multiple browser : OK (5)
 
 Multiple language support : KO (5) Can pass
 
@@ -130,10 +130,8 @@ Server-Side Pong and API : KO (10) Can pass
 
 MANDATORY : KO (+25)
 
-TOTAL OK : 70 (6 Major Module and 2 Minor Module)
+TOTAL OK : 85 (7 Major Module and 3 Minor Module) or almost
 
 TOTAL POTENTIAL : 25 (1 Major Module and 3 Minor Module)
-
-TOTAL FAIL : 55 (3 Major Module and 5 Minor Module)
 
 GOAL : 100
