@@ -1,6 +1,6 @@
 Important
 - Friends
-- Server connection
+- Server connection OK
 - Test Remote
 
 Less Important
