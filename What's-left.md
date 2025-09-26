@@ -1,11 +1,12 @@
 Important
 - Friends
-- Server connection OK
 - Test Remote
-- Don't get all user in PongGame
+- Avatar loading even if don't exist
+
 
 Less Important
 -3d graphics
+- Don't get all user in PongGame
 
 
 For friend here are the request :
