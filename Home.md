@@ -75,13 +75,13 @@ Users can subscribe securely : OK
 
 Registerd users can securely login : OK
 
-Users can select a unique display name for tournaments : KO
+Users can select a unique display name for tournaments : OK
 
-Users can update their info : KO
+Users can update their info : OK
 
 Users can upload avatar with default option : OK
 
-Users can add friend and view their status : KO
+Users can add friend and view their status : OK
 
 User profiles display their stats : OK
 
