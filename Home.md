@@ -19,7 +19,7 @@ Single Page : OK
 
 Firefox Compatible : OK
 
-No Error : KO
+No Error : OK
 
 Docker to run Website : OK
 
@@ -66,7 +66,7 @@ FrameWork for backend : OK (10)
 
 FrameWork for frontend : KO (5)
 
-Databse for backend : OK (5)
+Database for backend : OK (5)
 
 
 ## //User Management or Standard user management (10)
@@ -130,7 +130,7 @@ Server-Side Pong and API : KO (10) Can pass
 
 MANDATORY : KO (+25)
 
-TOTAL OK : 85 (7 Major Module and 3 Minor Module) or almost
+TOTAL OK : 75 (7 Major Module and 3 Minor Module) or almost
 
 TOTAL POTENTIAL : 25 (1 Major Module and 3 Minor Module)
 
